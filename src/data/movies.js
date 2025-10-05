@@ -1,0 +1,110 @@
+
+const hitsmovies = [
+ {
+  id: 'mov1',
+ title: 'Taare Zameen Par',
+  genre: 'Drama',
+  rating: 8.3,
+  year: 2007,
+  poster: 'https://resize.indiatvnews.com/en/resize/newbucket/1080_-/2024/11/movie10-1731571002.webp',
+  description: 'A misunderstood child struggling in school discovers his creative potential through the help of a kind teacher.',
+  cast: ['Darsheel Safary', 'Aamir Khan'],
+
+},
+  {
+    id: 'mov2',
+    title: '3 Idiots',
+  genre: 'Comedy',
+  rating: 8.4,
+  year: 2009,
+  poster: 'https://www.tallengestore.com/cdn/shop/products/3_Idiots_35dfe421-8426-4556-b410-c033ccedd460.jpg?v=1582192744',
+  description: 'Three engineering students explore friendship, creativity, and the flaws of India’s education system.',
+  cast: ['Aamir Khan', 'R. Madhavan', 'Sharman Joshi'],
+  },
+  {
+    id: 'mov3',
+    title: 'Krrish',
+  genre: 'Action',
+  rating: 7.1,
+  year: 2006,
+  poster: 'https://m.media-amazon.com/images/M/MV5BMjI0MzU3MTM1Ml5BMl5BanBnXkFtZTgwOTk2MjQ0MDE@._V1_FMjpg_UX1000_.jpg',
+  description: 'A young man with extraordinary powers becomes a superhero to protect the world from an evil scientist.',
+  cast: ['Hrithik Roshan', 'Priyanka Chopra Jonas'],
+  },
+  {
+    id: 'mov4',
+    title: 'A Wednesday!',
+  genre: 'Thriller',
+  rating: 8.1,
+  year: 2008,
+  poster: 'https://m.media-amazon.com/images/S/pv-target-images/e9f3af78125e1faf8154be88ea2befbc23f9dea94100d11d349e3c6dca6d574b.jpg',
+  description: 'A mysterious man takes justice into his own hands by threatening to detonate bombs across Mumbai.',
+  cast: ['Naseeruddin Shah', 'Anupam Kher'],
+  },
+  {
+    id: 'mov5',
+  title: 'Taarzan: The Wonder Car',
+  genre: 'Sci-Fi',
+  rating: 5.1,
+  year: 2004,
+  poster: 'https://image.tmdb.org/t/p/original/w2NCMJ6liMBy8RyMz7eEhc6t4jn.jpg',
+  description: 'A young man builds a futuristic car that becomes possessed by his late father’s spirit to take revenge.',
+  cast: ['Vatsal Sheth', 'Ayesha Takia'],
+  },];
+
+  const trending=[
+  {
+  id: 'mov6',
+  title: 'Jolly LLB 3',
+  genre: 'Comedy',
+  rating: 7.0,
+  year: 2025,
+  poster: 'https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/Jolly_LLB_3_poster.jpg/250px-Jolly_LLB_3_poster.jpg',
+  description: 'The third installment in the Jolly LLB series continues the satirical take on the Indian legal system, blending humor with courtroom drama.',
+  cast: ['Akshay Kumar', 'Arshad Warsi', 'Huma Qureshi'],
+},
+{
+  id: 'mov7',
+  title: 'Dhadak 2',
+  genre: 'Drama',
+  rating: 8.3,
+  year: 2025,
+  poster: 'https://www.acmodasi.in/amdb/images/movie/f/a/dhadak-2-2025-zCq64s.jpg',
+  description: 'A poignant love story that delves into caste-based discrimination and social inequality in contemporary India.',
+  cast: ['Siddhant Chaturvedi', 'Triptii Dimri'],
+},
+{
+  id: 'mov8',
+  title: 'War 2',
+  genre: 'Thriller',
+  rating: 7.9,
+  year: 2025,
+  poster: 'https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/war-2-et00356501-1755672553.jpg',
+  description: 'The sequel to the 2019 hit War, this film continues the high-octane action saga with intense combat sequences.',
+  cast: ['Hrithik Roshan', 'Jr. NTR', 'Kiara Advani'],
+},
+{
+  id: 'mov9',
+  title: 'Don 3',
+  genre: 'Sci-Fi',
+  rating: 7.5,
+  year: 2025,
+  poster: 'https://i.pinimg.com/736x/25/27/12/252712e4e5d497fd822e6e497c2f1151.jpg',
+  description: 'The third installment in the Don franchise, this film combines action with science fiction elements, continuing the story of the elusive Don.',
+  cast: ['Shah Rukh Khan', 'Deepika Padukone'],
+},
+{
+  id: 'mov10',
+  title: 'Sunny Sanskari Ki Tulsi Kumari',
+  genre: 'Comedy',
+  rating: 6.8,
+  year: 2025,
+  poster: 'https://akm-img-a-in.tosshub.com/indiatoday/images/story/202508/sunny-sanskari-ki-tulsi-kumari-293240308-3x4.jpg?VersionId=XUEeqkdnqyueTaAajC7Ir8w0SKmkWMLj',
+  description: 'A lighthearted romantic drama that explores the complexities of love and tradition in modern times.',
+  cast: ['Varun Dhawan', 'Janhvi Kapoor', 'Sanya Malhotra', 'Rohit Saraf'],
+},
+
+];
+
+export default hitsmovies;
+export { trending };
