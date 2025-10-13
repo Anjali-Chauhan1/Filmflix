@@ -1,5 +1,5 @@
 
-const hitsmovies = [
+const moviesData = [
  {
   id: 'mov1',
  title: 'Taare Zameen Par',
