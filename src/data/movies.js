@@ -106,5 +106,5 @@ const moviesData = [
 
 ];
 
-export default hitsmovies;
+export default moviesData;
 export { trending };
